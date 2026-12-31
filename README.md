@@ -37,9 +37,9 @@ mashr/tasks/      one module per task: starting libraries, seed, baselines, spli
 scripts/          run.sh (an RSI run), prepare_data.py (v8 benchmarks), prepare_bench.py (v6 data/bench)
 data/             math/ (prm800k splits), code/splits.json, qa/ (built by scripts/prepare_data.py),
                   _download/ (raw files, git-ignored), bench/ + transfer/ (v6, unused)
-results/          see results/README.md: cache/ (LLM call cache), v8/ (runs of this code), v7/, v6/
+results/          run outputs, git-ignored: cache/ (LLM call cache), v8/ (runs of this code)
 docs/             reports, ahe_prompts.md (the AHE paper's prompts, for comparison)
-archive/          tarballs: code of v1-v5 and of v6, results of v1-v5, v6 smoke/aborted runs
+archive/          tarballs: code of v1-v5 and of v6
 ```
 
 ## Benchmarks (v8)
